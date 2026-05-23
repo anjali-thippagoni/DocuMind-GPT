@@ -1,0 +1,20 @@
+{
+  "name": "documind-gpt",
+  "version": "1.0.0",
+  "description": "AI-Powered PDF Chat & Document Assistant",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently \"npm run dev --workspace=frontend\" \"npm run dev --workspace=backend\"",
+    "frontend": "npm run dev --workspace=frontend",
+    "backend": "npm run dev --workspace=backend",
+    "build": "npm run build --workspace=frontend",
+    "install-all": "npm install && npm --workspace=frontend install && npm --workspace=backend install"
+  },
+  "workspaces": [
+    "frontend",
+    "backend"
+  ],
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}

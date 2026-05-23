@@ -1,0 +1,17 @@
+frontend/
+backend/
+uploads/
+vector_store/
+*.pyc
+__pycache__/
+.env
+.env.local
+node_modules/
+dist/
+.DS_Store
+.vscode/
+.idea/
+*.log
+.venv/
+venv/
+env/
